@@ -1,0 +1,80 @@
+{
+    "parameters": [
+        {
+            "expr": "26.3",
+            "name": "sl",
+            "value": "26.3"
+        },
+        {
+            "expr": "33.4",
+            "name": "sw",
+            "value": "33.4"
+        },
+        {
+            "expr": "1",
+            "name": "sh",
+            "value": "1"
+        },
+        {
+            "expr": "0.035",
+            "name": "mt",
+            "value": "0.035"
+        },
+        {
+            "expr": "20.34",
+            "name": "pl",
+            "value": "20.34"
+        },
+        {
+            "expr": "27.4",
+            "name": "pw",
+            "value": "27.4"
+        },
+        {
+            "expr": "sl/2-pl/2",
+            "name": "ml",
+            "value": "2.98"
+        },
+        {
+            "expr": "1",
+            "name": "mw",
+            "value": "1"
+        },
+        {
+            "expr": "7.44",
+            "name": "inl",
+            "value": "7.44"
+        },
+        {
+            "expr": "2",
+            "name": "inw",
+            "value": "2"
+        },
+        {
+            "expr": "2.84",
+            "name": "sm",
+            "value": "2.84"
+        },
+        {
+            "expr": "0.5",
+            "name": "w",
+            "value": "0.5"
+        },
+        {
+            "expr": "1.84",
+            "name": "sn",
+            "value": "1.84"
+        },
+        {
+            "expr": "0.8154",
+            "name": "g",
+            "value": "0.8154"
+        },
+        {
+            "expr": "0.30",
+            "name": "gap",
+            "value": "0.30"
+        }
+    ],
+    "version": 1
+}
